@@ -38,6 +38,14 @@ My analytical approach combines First Principles, Pareto analysis, PDCA, DMAIC, 
 
 These repositories include independent case studies, analytical models and application prototypes, including AI-assisted development. Simulated outcomes are not actual employer achievements. Project-specific documentation identifies assumptions, data limitations and testing status; full independent validation and production readiness are not claimed.
 
+## How to review my work
+
+Start with a featured project above. Each original project README now includes a file map or application overview, an explanation of its decision logic, a worked or reference example, and validation guidance. Where implementation could not be inspected, the documentation explicitly identifies that limitation. Test plans describe proposed checks, not automatically completed tests.
+
+Supporting projects: [StoreWise inventory](https://github.com/StiliIlist/storewise-inventory-app) · [Production Grid](https://github.com/StiliIlist/ProdcutionGrid) · [InvoiceMaker](https://github.com/StiliIlist/InvoiceMaker) · [Financial scenario calculator](https://github.com/StiliIlist/house-flipping-calculator) · [RecipeBook](https://github.com/StiliIlist/RecipeBook).
+
+[SQL joins coursework](https://github.com/StiliIlist/practice-it-sql-joins-3085459) is a LinkedIn Learning exercise; original instructor attribution and licensing are preserved.
+
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/stilian-gorici) · [GitHub projects](https://github.com/StiliIlist?tab=repositories)
