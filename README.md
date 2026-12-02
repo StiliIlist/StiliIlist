@@ -1,16 +1,43 @@
-## Hi there 👋
+# Stilian Gorici
 
-<!--
-**StiliIlist/StiliIlist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Operations Management | Business Systems & Analytics | Operational Excellence**
 
-Here are some ideas to get you started:
+Operations management professional with 13+ years of experience across production, hospitality, construction and property maintenance. Currently pursuing a Master of Science in Operations Management at the University of Arkansas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My portfolio connects quantitative analysis, operational leadership and business systems to practical management decisions: improving service delivery, allocating resources, managing suppliers and building repeatable processes.
+
+## Featured operations management projects
+
+| Project | Business problem and demonstrated methods |
+|---|---|
+| [Vendor & Scaled Operations Decision Lab](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public.) | Make-or-buy decisions, vendor selection, capacity planning, commercial sensitivity, seven scenarios and risk governance. [Excel model](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/Vendor_Scaled_Operations_Lab.xlsx) |
+| [Workplace Operations Command Center](https://github.com/StiliIlist/workplace-operations-command-center) | Facilities budgeting, procurement, vendor performance, work-order SLAs, workforce planning and executive reporting. |
+| [Retail Demand Planning Case Study](https://github.com/StiliIlist/retail-company-a-case-study) | Demand forecasting, inventory optimization, supplier performance and standard operating procedures. Reported case-study metrics require independent verification. |
+| [Data Center Operations Framework](https://github.com/StiliIlist/data-center-operations-framework) | Reliability metrics, capacity, incident response, root-cause analysis and preventive maintenance in illustrative technical scenarios. |
+
+[**Explore the curated operations management portfolio**](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/PORTFOLIO.md)
+
+## Management and analytical competencies
+
+- Operations strategy, process improvement and performance measurement
+- Vendor management, commercial negotiations and outsourcing analysis
+- Demand forecasting, inventory control and capacity planning
+- Budgeting, financial modeling and scenario analysis
+- Facilities and workplace operations, maintenance planning and reliability
+- Cross-functional execution, systems implementation and operational controls
+
+## Tools and methodology
+
+Excel (decision models, forecasting, dashboards) · Power BI · Microsoft 365 · Smartsheet · Kronos
+
+Additional technical learning: SQL, Python and browser-based application prototypes.
+
+My analytical approach combines First Principles, Pareto analysis, PDCA, DMAIC, scenario analysis and risk assessment, with explicit assumptions and validation criteria.
+
+## Portfolio integrity
+
+These repositories include independent case studies, analytical models and application prototypes, including AI-assisted development. Simulated outcomes are not actual employer achievements. Project-specific documentation identifies assumptions, data limitations and testing status; full independent validation and production readiness are not claimed.
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/stilian-gorici) · [GitHub projects](https://github.com/StiliIlist?tab=repositories)
