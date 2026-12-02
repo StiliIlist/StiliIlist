@@ -46,6 +46,22 @@ Supporting projects: [StoreWise inventory](https://github.com/StiliIlist/storewi
 
 [SQL joins coursework](https://github.com/StiliIlist/practice-it-sql-joins-3085459) is a LinkedIn Learning exercise; original instructor attribution and licensing are preserved.
 
+## Automated quality evidence
+
+Eight of nine original projects have recorded successful scoped automated QA runs; Production Grid's strict workbook scan detected stored errors and remains unresolved. A passing smoke or reference-model test does not certify full functionality, security, or Excel recalculation.
+
+| Project | Evidence |
+|---|---|
+| Workplace Command Center | [Browser QA](https://github.com/StiliIlist/workplace-operations-command-center/actions/runs/46787554288) |
+| Retail Demand Planning | [Synthetic reference model QA](https://github.com/StiliIlist/retail-company-a-case-study/actions/runs/46787597881) |
+| Vendor Operations Lab | [Baseline CSV QA](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./actions/runs/46787594678) |
+| InvoiceMaker | [Browser QA](https://github.com/StiliIlist/InvoiceMaker/actions/runs/46789924792) |
+| StoreWise | [Browser QA](https://github.com/StiliIlist/storewise-inventory-app/actions/runs/46789958235) |
+| Data Center Framework | [Browser QA](https://github.com/StiliIlist/data-center-operations-framework/actions/runs/46789941328) |
+| House Flipping Calculator | [Browser QA](https://github.com/StiliIlist/house-flipping-calculator/actions/runs/46789932072) |
+| RecipeBook | [Browser QA](https://github.com/StiliIlist/RecipeBook/actions/runs/46789950371) |
+| Production Grid | [Failed structural QA; corrective action documented](https://github.com/StiliIlist/ProdcutionGrid/actions/runs/46789987004) |
+
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/stilian-gorici) · [GitHub projects](https://github.com/StiliIlist?tab=repositories)
