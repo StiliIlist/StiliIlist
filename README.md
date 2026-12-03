@@ -17,6 +17,10 @@ I focus on translating operational problems into measurable decisions through pr
 
 [**Explore the full portfolio and continuous improvement register**](https://github.com/StiliIlist/vendor-scaled-operations-lab-Select-Public./blob/main/PORTFOLIO.md)
 
+## Operations Analytics Lab
+
+[Explore ten analytical reference models](operations-analytics-lab/README.md) covering forecasting, regression, simulation, transportation, inventory, supply chain, quality, reliability, capacity and finance. Synthetic examples with executable acceptance checks; Excel expansion is planned.
+
 ## Core competencies
 
 Operations strategy · Process improvement · Performance measurement · Vendor management · Budgeting and financial modeling · Forecasting and inventory planning · Workplace and facilities operations · Cross-functional execution
